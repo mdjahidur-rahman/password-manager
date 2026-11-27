@@ -100,8 +100,7 @@ Password_Manager/
 
 ## ⚠️ Notes
 
-- `vault.json` contains your encrypted passwords and is **never**
-  committed to git (see `.gitignore`).
+- `vault.json` contains your encrypted passwords
 - If you forget your master password, the vault cannot be opened —
   that is the point of the design.
 - This is a learning project, built to understand how real password
